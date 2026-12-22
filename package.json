@@ -3,7 +3,7 @@
   "version": "0.0.1",
   "private": true,
   "type": "module",
-  "packageManager": "bun@1.4.4",
+  "packageManager": "bun@1.4.5",
   "scripts": {
     "dev": "bun --bun astro dev",
     "build": "bun --bun astro build",
@@ -19,14 +19,14 @@
     "ci": "bun lint && bun fmt --check && bun check && bun test tests && bun run build && bun run check:dist"
   },
   "dependencies": {
-    "astro": "7.4.8"
+    "astro": "7.5.2"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
-    "@playwright/test": "1.65.0",
-    "@types/bun": "1.4.4",
+    "@playwright/test": "1.66.0",
+    "@types/bun": "1.4.5",
     "lightningcss": "1.33.0",
-    "sharp": "0.35.5",
+    "sharp": "0.35.6",
     "typescript": "6.0.3",
     "upng-js": "2.1.0"
   }
