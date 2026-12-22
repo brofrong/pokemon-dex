@@ -27,7 +27,7 @@
     "@types/bun": "1.5.0",
     "lightningcss": "1.33.0",
     "sharp": "0.35.6",
-    "typescript": "6.0.3",
+    "typescript": "7.1.2",
     "upng-js": "2.1.0"
   }
 }
