@@ -11,5 +11,11 @@
     "e2e/**/*",
     "playwright.config.ts"
   ],
-  "exclude": ["dist/"]
+  "exclude": ["dist/"],
+  "contentMappers": [
+    {
+      "package": "@astrojs/ts-content-mapper",
+      "extensions": [".astro"]
+    }
+  ]
 }

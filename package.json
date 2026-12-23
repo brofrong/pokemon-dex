@@ -10,7 +10,7 @@
     "preview": "bun --bun astro preview",
     "lint": "bun lint --no-script scripts src/**/*.ts tests e2e/*.ts playwright.config.ts",
     "format": "bun fmt scripts src/**/*.ts tests e2e/*.ts playwright.config.ts",
-    "check": "bun --bun astro sync && bun check --no-script && bun --bun astro check",
+    "check": "bun --bun astro sync && bun check --no-script --runExternalCode",
     "test": "bun test tests",
     "data": "bun scripts/data/build-gen.ts",
     "sprites": "bun scripts/sprites/build-all.ts",
@@ -22,7 +22,7 @@
     "astro": "7.5.2"
   },
   "devDependencies": {
-    "@astrojs/check": "0.9.12",
+    "@astrojs/ts-content-mapper": "0.2.1",
     "@playwright/test": "1.66.1",
     "@types/bun": "1.5.0",
     "lightningcss": "1.33.0",
