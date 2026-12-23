@@ -1,5 +1,6 @@
 # Bun formats and lints JS/TS here, not `.astro`: `lint` and `format` in package.json name the files,
-# and `astro check` in the `check` script checks the types and templates of `.astro`.
+# and `bun check --runExternalCode` in the `check` script checks the types and templates of `.astro`
+# through @astrojs/ts-content-mapper (contentMappers in tsconfig.json).
 
 [fmt]
 ignorePatterns = [
