@@ -19,7 +19,7 @@
     "ci": "bun lint && bun fmt --check && bun check && bun test tests && bun run build && bun run check:dist"
   },
   "dependencies": {
-    "astro": "7.5.4"
+    "astro": "7.5.5"
   },
   "devDependencies": {
     "@astrojs/ts-content-mapper": "0.2.1",
